@@ -1,13 +1,13 @@
 # Maintainer: David Heinemeier Hansson <david@hey.com>
 pkgname='omarchy-themes-backgrounds'
-pkgver=2026.12.21
+pkgver=2026.12.26
 pkgrel=1
 pkgdesc='Background stills for the Omarchy themes'
 arch=('any')
 url='https://github.com/omacom/omarchy-themes-backgrounds'
 license=('MIT')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('cd46e2ae902e68e7f9f6c7b930eb0247481f4c38e76dc5b1ee711b010b105e66')
+sha256sums=('f1667c2117bb3f3e17dd4fe41451a315bdf6b19f6f0dced555a68a272f5db5d1')
 
 package() {
   cd "$srcdir/$pkgname-$pkgver"
